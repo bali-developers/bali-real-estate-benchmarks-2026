@@ -1,0 +1,22 @@
+district_slug,district_name,purchase_median_usd,purchase_basis,adr_usd,adr_source,assumed_occupancy_pct,assumed_opex_pct,gross_yield_pct,net_yield_pct,payback_years
+tabanan,Tabanan,192902,villa_median,197.74,villa_2br_low,65,25,24.32,18.24,5.5
+sanur,Sanur,311729,villa_median,233.75,villa_2br_low,65,25,17.79,13.34,7.5
+jimbaran,Jimbaran,259259,villa_median,193.77,villa_2br_low,65,25,17.73,13.3,7.5
+nusa-dua,Nusa Dua,216049,villa_median,158.67,villa_2br_low,65,25,17.42,13.07,7.7
+kedungu,Kedungu,188272,district_median,123.45,villa_2br_low,65,25,15.56,11.67,8.6
+uluwatu,Uluwatu,287037,villa_median,183.42,villa_2br_low,65,25,15.16,11.37,8.8
+lovina,Lovina,219136,villa_median,116.07,villa_2br_low,65,25,12.57,9.43,10.6
+pererenan,Pererenan,406823,villa_median,211.09,villa_2br_low,65,25,12.31,9.23,10.8
+ubud,Ubud,283951,villa_median,135.37,villa_2br_low,65,25,11.31,8.48,11.8
+balangan,Balangan,277315,villa_median,132.2,villa_2br_low,65,25,11.31,8.48,11.8
+seminyak,Seminyak,462963,villa_median,218.09,villa_2br_low,65,25,11.18,8.38,11.9
+ungasan,Ungasan,277778,villa_median,127.63,villa_2br_low,65,25,10.9,8.18,12.2
+canggu,Canggu,401235,villa_median,167.16,villa_2br_low,65,25,9.88,7.41,13.5
+kuta,Kuta,320988,villa_median,130.21,villa_2br_low,65,25,9.62,7.22,13.9
+nusa-penida,Nusa Penida,339967,district_median,137.66,villa_2br_low,65,25,9.61,7.21,13.9
+kerobokan,Kerobokan,370370,villa_median,122.44,villa_2br_low,65,25,7.84,5.88,17
+pecatu,Pecatu,524691,villa_median,167.17,villa_2br_low,65,25,7.56,5.67,17.6
+cemagi,Cemagi,555556,villa_median,159.16,villa_2br_low,65,25,6.8,5.1,19.6
+denpasar,Denpasar,135802,district_median,35.8,primary_adr,65,25,6.25,4.69,21.3
+umalas,Umalas,540123,villa_median,131.37,villa_2br_low,65,25,5.77,4.33,23.1
+gianyar,Gianyar,370370,villa_median,46.48,primary_adr,65,25,2.98,2.23,44.8
